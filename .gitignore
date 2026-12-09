@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/satcomp-2022-anniversary-track/cnf/
+data/satcomp-2026-main-track/cnf/
